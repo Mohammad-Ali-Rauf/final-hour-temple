@@ -255,10 +255,6 @@ final-hour-dojo/
 │       ├── monitoring.ts      # Performance tracking
 │       ├── optimization.ts    # Optimization utilities
 │       └── memory.ts          # Memory management
-└── 📚 docs/
-    ├── architecture/          # Architecture decisions
-    ├── api/                  # Type-safe API documentation
-    └── contributions/        # Contribution guidelines
 ```
 
 ### 🎯 Core Type Definitions
